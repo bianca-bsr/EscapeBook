@@ -1,4 +1,26 @@
+
+# Java - compiled files
+*.class
+
+# IntelliJ IDEA
 .idea/
 *.iml
 out/
-*.class
+
+# Build files
+build/
+target/
+
+# Log files
+*.log
+
+# Java packages
+*.jar
+*.war
+
+# Temporary files
+*.tmp
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
